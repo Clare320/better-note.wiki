@@ -1,0 +1,3 @@
+# iBeacon遇到问题
+## 当iBeacon在Framework中触发监听时，在framework内部的locationManager代理回调不会执行enterRegion和exitRegion方法，在AppDelegate中监听iBeacon相关回调则会执行。但是在另一个项目中使用pod集成时则没有这个问题。
+## 同一时间会多次触发enterRegion和exitRegion回调。
